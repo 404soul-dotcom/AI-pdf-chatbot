@@ -1,2 +1,2 @@
 # AI-pdf-chatbot
-a pdf chatbot that analyzes multiple (or a single) uploaded pdf and answers questions about it
+a pdf chatbot that analyzes uploaded pdf(s) and answers questions about it
